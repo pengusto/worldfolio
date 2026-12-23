@@ -1,6 +1,9 @@
 # Pengusto Worldfolio
 
-<a href="https://pengusto.github.io/worldfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/worldfolio-banner-dark-v1.png"><source media="(prefers-color-scheme: light)" srcset="docs/assets/worldfolio-banner-light-v1.png"><img src="docs/assets/worldfolio-banner-light-v1.png" width="1200" alt="Worldfolio — Pengusto’s penguin drives an orange rover between project destinations. Open the interactive portfolio."></picture></a>
+<a href="https://pengusto.github.io/worldfolio/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="readme-assets/pengusto-banner-v2-dark.jpg">
+  <img src="readme-assets/pengusto-banner-v2-light.jpg" alt="Penguin banner for Worldfolio" width="100%">
+</picture></a>
 
 [Open the portfolio](https://pengusto.github.io/worldfolio/) · [GitHub profile](https://github.com/pengusto)
 
